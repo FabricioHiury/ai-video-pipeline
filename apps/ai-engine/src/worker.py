@@ -30,12 +30,13 @@ def update_status(project_id, status, video_url=None):
 def process_job(job_data):
     project_id = job_data.get("projectId")
     theme = job_data.get("theme")
+    history = job_data.get("history", "")
     
     print(f"Processing job for project: {project_id}")
     update_status(project_id, "SCRIPTING")
     
     try:
-        agents = VideoAgents()
+        agents = VideoAgents(history=history)
         tasks = VideoTasks()
         
         screenwriter = agents.screenwriter()
