@@ -11,9 +11,9 @@
   "devDependencies": {
     "typescript": "^5.0.0",
     "eslint": "^8.0.0",
-    "prisma": "^5.0.0"
+    "prisma": "^7.0.1"
   },
   "dependencies": {
-    "@prisma/client": "^5.0.0"
+    "@prisma/client": "^7.0.1"
   }
 }
